@@ -16634,7 +16634,7 @@
         },
         { "id": [ "cave" ], "fg": 9448, "rotates": false },
         { "id": [ "cave_underground" ], "fg": 9449, "rotates": false },
-        { "id": [ "communitygarden", "communitygarden_roof" ], "fg": 9450, "rotates": false },
+        { "id": [ "communitygarden", "communitygarden_2", "communitygarden_roof", "communitygarden_2_roof" ], "fg": 9450, "rotates": false },
         { "id": [ "crater", "necropolis_a_14", "necropolis_a_35", "necropolis_a_38" ], "fg": 9451, "rotates": false },
         { "id": "cs_city_dump_small", "fg": 9452, "rotates": false },
         { "id": "cs_open_sewer", "fg": 9453, "rotates": false },
