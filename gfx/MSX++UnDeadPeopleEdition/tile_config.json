@@ -16981,7 +16981,7 @@
             "house_inner_garden",
             "house_fortified"
           ],
-          "fg": [ 9530, 9531, 9532, 9533 ],
+          "fg": [ 9530, 9533, 9532, 9531 ],
           "rotates": true
         },
         { "id": [ "house_farm" ], "fg": 9534, "rotates": false },
@@ -17082,7 +17082,7 @@
           "rotates": false
         },
         { "id": "outpost_cross", "fg": 9567, "rotates": false },
-        { "id": [ "park", "cs_private_park", "small_wooded_trail", "necropolis_a_30" ], "fg": 9568, "rotates": false },
+        { "id": [ "park", "cs_private_park", "cs_private_park_roof", "small_wooded_trail", "necropolis_a_30" ], "fg": 9568, "rotates": false },
         {
           "id": [
             "parking_garage_0_0",
@@ -17092,12 +17092,12 @@
             "parking_garage_roof_top",
             "parking_garage_down_0"
           ],
-          "fg": [ 9569, 9570, 9571, 9572 ],
+          "fg": [ 9569, 9572, 9571, 9570 ],
           "rotates": true
         },
         {
           "id": [ "parking_garage_0_1", "parking_garage_1_1", "parking_garage_2_1", "parking_garage_roof_1", "parking_garage_down_1" ],
-          "fg": [ 9571, 9572, 9569, 9570 ],
+          "fg": [ 9571, 9570, 9569, 9572 ],
           "rotates": true
         },
         { "id": [ "park_maze" ], "fg": 9573, "rotates": false },
@@ -17131,8 +17131,8 @@
           "fg": 9578,
           "rotates": false
         },
-        { "id": [ "PublicPond_1a" ], "fg": [ 9579, 9580, 9581, 9582 ], "rotates": true },
-        { "id": [ "PublicPond_1b" ], "fg": [ 9581, 9582, 9579, 9580 ], "rotates": true },
+        { "id": [ "PublicPond_1a" ], "fg": [ 9579, 9582, 9581, 9580 ], "rotates": true },
+        { "id": [ "PublicPond_1b" ], "fg": [ 9581, 9580, 9579, 9582 ], "rotates": true },
         { "id": [ "pump_station_1", "necropolis_a_7" ], "fg": [ 9584, 9585, 9586, 9583 ], "rotates": true },
         { "id": [ "pump_station_2", "necropolis_a_8" ], "fg": [ 9588, 9589, 9590, 9587 ], "rotates": true },
         { "id": "pwr_sub_s", "fg": 9591, "rotates": false },
@@ -17287,7 +17287,7 @@
         { "id": "trailhead", "fg": 9737, "rotates": false },
         { "id": "trailhead_outhouse_z0", "fg": 9738, "rotates": false },
         { "id": "trailhead_shack_z0", "fg": 9739, "rotates": false },
-        { "id": [ "TreeFarm_1a" ], "fg": 9740, "rotates": false },
+        { "id": [ "TreeFarm_1a", "TreeFarm_1a_roof" ], "fg": 9740, "rotates": false },
         { "id": "triffid_field", "fg": 9741, "rotates": false },
         { "id": "unknown_terrain", "fg": 9742, "rotates": false },
         { "id": [ "veterinarian" ], "fg": 9743, "rotates": false },
@@ -33355,6 +33355,22 @@
             "cathedral_1_NE",
             "cathedral_1_SW",
             "cathedral_1_SE",
+            "cathedral_2_NW",
+            "cathedral_2_NE",
+            "cathedral_2_SW",
+            "cathedral_2_SE",
+            "cathedral_3_NW",
+            "cathedral_3_NE",
+            "cathedral_3_SW",
+            "cathedral_3_SE",
+            "cathedral_4_NW",
+            "cathedral_4_NE",
+            "cathedral_5_NW",
+            "cathedral_5_NE",
+            "cathedral_6_NW",
+            "cathedral_6_NE",
+            "cathedral_7_NW",
+            "cathedral_7_NE",
             "church",
             "church_roof",
             "church_steeple",
@@ -34621,7 +34637,7 @@
         { "id": [ "pool_roof" ], "fg": 19344, "bg": 19346, "rotates": false, "has_om_transparency": true },
         { "id": [ "emptycommerciallot" ], "fg": 19345, "bg": 19346, "rotates": false, "has_om_transparency": true },
         {
-          "id": [ "open_air", "cs_private_park_roof" ],
+          "id": [ "open_air" ],
           "fg": [
             { "weight": 25, "sprite": 19346 },
             { "weight": 25, "sprite": 19347 },
@@ -34694,6 +34710,7 @@
             "house_w_3_roof",
             "house_w_4_roof",
             "house_w_5_roof",
+            "house_w_6_2ndfloor",
             "house_w_6_roof",
             "house_wooded_roof",
             "house_patio_roof",
@@ -34828,7 +34845,7 @@
             "house_suicide_roof",
             "house_inner_garden_roof"
           ],
-          "fg": [ 19350, 19351, 19352, 19353 ],
+          "fg": [ 19350, 19353, 19352, 19351 ],
           "bg": 19346,
           "rotates": true,
           "has_om_transparency": true
@@ -35401,99 +35418,70 @@
           "rotates": true,
           "has_om_transparency": true
         },
-        { "id": [ "urban_1_1" ], "fg": [ 19505, 19506, 19507, 19512 ], "rotates": true },
-        { "id": [ "urban_1_2" ], "fg": [ 19509, 19510, 19511, 19508 ], "rotates": true },
         {
-          "id": [ "urban_1_3", "urban_1_5" ],
-          "fg": [ 19513, 19514, 19515, 19520 ],
-          "bg": 19347,
+          "id": [
+            "urban_1_1",
+            "urban_2_1",
+            "urban_3_1",
+            "urban_4_3",
+            "urban_5_1",
+            "urban_6_1",
+            "urban_7_1"
+          ],
+          "fg": [ 19511, 19510, 19509, 19508 ],
+          "rotates": true
+        },
+        {
+          "id": [
+            "urban_1_2",
+            "urban_2_2",
+            "urban_3_2",
+            "urban_4_4",
+            "urban_5_2",
+            "urban_6_2",
+            "urban_7_2"
+          ],
+          "fg": [ 19507, 19506, 19505, 19512 ],
+          "rotates": true
+        },
+        {
+          "id": [
+            "urban_1_3",
+            "urban_1_6",
+            "urban_2_3",
+            "urban_2_5",
+            "urban_3_3",
+            "urban_3_5",
+            "urban_4_5",
+            "urban_4_7",
+            "urban_5_3",
+            "urban_5_5",
+            "urban_6_3",
+            "urban_6_5",
+            "urban_7_3",
+            "urban_7_5"
+          ],
+          "fg": [ 19519, 19518, 19517, 19516 ],
           "rotates": true,
           "has_om_transparency": true
         },
         {
-          "id": [ "urban_1_4", "urban_1_6" ],
-          "fg": [ 19517, 19518, 19519, 19516 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        { "id": [ "urban_2_1" ], "fg": [ 19505, 19506, 19507, 19512 ], "rotates": true },
-        { "id": [ "urban_2_2" ], "fg": [ 19509, 19510, 19511, 19508 ], "rotates": true },
-        {
-          "id": [ "urban_2_3", "urban_2_5" ],
-          "fg": [ 19513, 19514, 19515, 19520 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        {
-          "id": [ "urban_2_4", "urban_2_6" ],
-          "fg": [ 19517, 19518, 19519, 19516 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        { "id": [ "urban_3_1" ], "fg": [ 19505, 19506, 19507, 19512 ], "rotates": true },
-        { "id": [ "urban_3_2" ], "fg": [ 19509, 19510, 19511, 19508 ], "rotates": true },
-        {
-          "id": [ "urban_3_3", "urban_3_5" ],
-          "fg": [ 19513, 19514, 19515, 19520 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        {
-          "id": [ "urban_3_4", "urban_3_6" ],
-          "fg": [ 19517, 19518, 19519, 19516 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        { "id": [ "urban_5_1" ], "fg": [ 19505, 19506, 19507, 19512 ], "rotates": true },
-        { "id": [ "urban_5_2" ], "fg": [ 19509, 19510, 19511, 19508 ], "rotates": true },
-        {
-          "id": [ "urban_5_3", "urban_5_5" ],
-          "fg": [ 19513, 19514, 19515, 19520 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        {
-          "id": [ "urban_5_4", "urban_5_6" ],
-          "fg": [ 19517, 19518, 19519, 19516 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        { "id": [ "urban_4_3" ], "fg": [ 19505, 19506, 19507, 19512 ], "rotates": true },
-        { "id": [ "urban_4_4" ], "fg": [ 19509, 19510, 19511, 19508 ], "rotates": true },
-        {
-          "id": [ "urban_4_5", "urban_4_7" ],
-          "fg": [ 19513, 19514, 19515, 19520 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        {
-          "id": [ "urban_4_6", "urban_4_8" ],
-          "fg": [ 19517, 19518, 19519, 19516 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        { "id": [ "urban_6_1", "urban_7_1" ], "fg": [ 19505, 19506, 19507, 19512 ], "rotates": true },
-        { "id": [ "urban_6_2", "urban_7_2" ], "fg": [ 19509, 19510, 19511, 19508 ], "rotates": true },
-        {
-          "id": [ "urban_6_3", "urban_7_3", "urban_6_5", "urban_7_5" ],
-          "fg": [ 19513, 19514, 19515, 19520 ],
-          "bg": 19347,
-          "rotates": true,
-          "has_om_transparency": true
-        },
-        {
-          "id": [ "urban_6_4", "urban_7_4", "urban_6_6", "urban_7_6" ],
-          "fg": [ 19517, 19518, 19519, 19516 ],
-          "bg": 19347,
+          "id": [
+            "urban_1_4",
+            "urban_2_4",
+            "urban_2_6",
+            "urban_3_4",
+            "urban_3_6",
+            "urban_4_6",
+            "urban_4_8",
+            "urban_5_4",
+            "urban_5_6",
+            "urban_6_4",
+            "urban_6_6",
+            "urban_7_4",
+            "urban_7_6"
+          ],
+          "fg": [ 19515, 19514, 19513, 19520 ],
           "rotates": true,
           "has_om_transparency": true
         },
@@ -35508,7 +35496,7 @@
             "urban_5_1_basement",
             "urban_6_1_basement"
           ],
-          "fg": [ 19523, 19524, 19525, 19530 ],
+          "fg": [ 19523, 19528, 19525, 19526 ],
           "rotates": true
         },
         {
@@ -35520,7 +35508,7 @@
             "urban_5_2_basement",
             "urban_6_2_basement"
           ],
-          "fg": [ 19527, 19528, 19529, 19526 ],
+          "fg": [ 19527, 19524, 19529, 19530 ],
           "rotates": true
         },
         {
@@ -35694,6 +35682,13 @@
             "radio_tower_even",
             "radio_tower_odd",
             "radio_tower_top",
+            "wasp_tower_roof_1",
+            "wasp_tower_even_1",
+            "wasp_tower_odd_1",
+            "wasp_tower_even_2",
+            "wasp_tower_odd_2",
+            "wasp_tower_top",
+            "wasp_tower_roof",
             "mil_base_3i1",
             "mil_base_3i2",
             "mil_base_3i3",
